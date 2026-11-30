@@ -1,0 +1,6 @@
+{
+  "name": "EcoSort - Smart Waste Management",
+  "description": "Sistem manajemen pemilahan sampah cerdas bertenaga AI untuk klasifikasi Organik, Anorganik, dan Limbah B3, peta drop point daur ulang, serta pelacakan jejak karbon dan EcoPoints.",
+  "requestFramePermissions": ["camera", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
